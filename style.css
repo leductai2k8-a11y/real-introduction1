@@ -1,0 +1,49 @@
+:root { --rm-blue: #00529F; --rm-gold: #FEBE10; --rm-dark: #121212; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Roboto', sans-serif; background: #f4f4f4; scroll-behavior: smooth; }
+
+/* Header */
+header { background: var(--rm-blue); color: white; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+#club-logo { height: 40px; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; }
+
+/* Hero */
+.hero { height: 450px; background: url('images/stadium.jpg') center/cover fixed; position: relative; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+.hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); }
+.hero-content { position: relative; z-index: 2; }
+.hero h1 { font-family: 'Oswald', sans-serif; font-size: 3.5rem; }
+
+/* Countdown Match Card */
+.match-countdown { margin-top: -60px; padding: 0 5%; position: relative; z-index: 10; }
+.match-card { max-width: 800px; margin: 0 auto; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); overflow: hidden; text-align: center; }
+.match-header { background: #eee; padding: 10px; font-weight: bold; color: #666; font-size: 0.8rem; }
+.match-main { display: flex; justify-content: center; align-items: center; padding: 25px; gap: 40px; }
+.team img { height: 70px; display: block; margin: 0 auto 10px; }
+.team span { font-family: 'Oswald', sans-serif; font-weight: bold; font-size: 1.2rem; }
+.vs { font-family: 'Oswald', sans-serif; font-size: 2.5rem; color: var(--rm-gold); font-weight: bold; }
+.match-info { padding-bottom: 20px; color: #555; font-weight: 500; }
+
+#countdown-timer { display: flex; background: var(--rm-blue); padding: 20px; justify-content: space-around; }
+.time-box span { display: block; font-size: 2.2rem; color: var(--rm-gold); font-weight: bold; font-family: 'Oswald', sans-serif; }
+.time-box p { color: white; font-size: 0.7rem; text-transform: uppercase; }
+
+/* Sections */
+.section-title { text-align: center; padding: 60px 0 30px; font-family: 'Oswald', sans-serif; color: var(--rm-blue); text-transform: uppercase; font-size: 2.2rem; }
+.about-section { padding: 40px 10%; background: white; }
+.about-container { display: flex; gap: 40px; align-items: center; }
+.about-text { flex: 1; line-height: 1.8; }
+.about-image img { width: 100%; border-radius: 10px; }
+
+.trophy-grid { display: flex; justify-content: center; gap: 30px; padding-bottom: 50px; }
+.trophy-item { display: flex; align-items: center; gap: 20px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.trophy-item img { height: 70px; }
+.count { font-size: 2.5rem; color: var(--rm-blue); font-family: 'Oswald', sans-serif; font-weight: bold; }
+
+.player-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; padding: 0 5% 50px; }
+.player-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; padding-bottom: 15px; }
+.player-card img { width: 100%; height: 250px; object-fit: cover; object-position: top; }
+.player-card h3 { font-family: 'Oswald', sans-serif; color: var(--rm-blue); margin: 10px 0; }
+
+footer { background: var(--rm-dark); color: #777; text-align: center; padding: 30px; }
